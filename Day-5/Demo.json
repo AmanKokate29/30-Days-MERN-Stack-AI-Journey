@@ -1,0 +1,23 @@
+
+
+{
+    "id": 101,
+    "name": "Aman Kokate",
+    "email": "aman@example.com",
+    "role": "Developer",
+    "skills": [
+        "JavaScript",
+        "React.js",
+        "Node.js",
+        "MongoDB"
+    ],
+    "isActive": true,
+    "address": {
+        "city": "Pune",
+        "state": "Maharashtra",
+        "country": "India"
+    }
+}
+
+
+
